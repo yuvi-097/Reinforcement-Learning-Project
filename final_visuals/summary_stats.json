@@ -1,0 +1,36 @@
+{
+  "innovative": {
+    "traps": 504,
+    "avg_steps": 16.712273641851105,
+    "avg_reward": 3.3092000000000015,
+    "goal_rate": 99.4
+  },
+  "baseline": {
+    "traps": 1182,
+    "avg_steps": 21.477459016393443,
+    "avg_reward": -4.302199999999979,
+    "goal_rate": 97.6
+  },
+  "ablation_no_nstep": {
+    "traps": 1256,
+    "avg_steps": 23.922764227642276,
+    "avg_reward": -5.073799999999988,
+    "goal_rate": 98.4
+  },
+  "ablation_no_boredom": {
+    "traps": 533,
+    "avg_steps": 17.048192771084338,
+    "avg_reward": 3.0582000000000025,
+    "goal_rate": 99.6
+  },
+  "percentage_improvements": {
+    "trap_reduction_vs_no_nstep": 59.87,
+    "step_efficiency_vs_no_nstep": 30.14,
+    "trap_increase_without_nstep_pct": 149.21,
+    "trap_reduction_vs_baseline": 57.36
+  },
+  "algorithm_comparison": {
+    "q_learning_cautious_emotion_pct": 4.53,
+    "sarsa_cautious_emotion_pct": 5.66
+  }
+}
